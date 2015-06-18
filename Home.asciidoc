@@ -1,0 +1,16 @@
+Welcome to the Nohidy wiki!
+
+Nohidy is an idea
+an idea that security software should be free of charge.
+
+>Nohidy is lightweight easy to use and opensource
+
+I have had Nohidy in my head a long time and started to code it in my lang(python) and it was thought to replace the big companies security programs with an free ,better,smarter, easier to use software that will detect viruses and rootkits and protect your system from being apart of botnets
+
+Nohidy is not made as an anti virus,So think that Nohidy doesnt put up firewalls and stops 0days, its audits and finds viruses 
+
+What Nohidy does:
+audits your system to find backdoors and rootkits
+protects logfiles
+configures logs
+protects ur network
